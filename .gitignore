@@ -1,0 +1,35 @@
+# Build
+build/
+out/
+cmake-build-*/
+*.obj
+*.lib
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+CMakeSettings.json
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temp
+*.tmp
+*.bak
+~$*
+
+# Generated test output
+real_data_test/result_*.docx
+
+# Large PBT JSON reports (MD versions committed)
+phase3_pbt_report*.json
