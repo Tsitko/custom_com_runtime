@@ -652,7 +652,7 @@ private:
 ## Project Structure
 
 ```
-custom_com_plus_test/
+custom_com_runtime/
 ├── include/custom/          # Public API
 │   ├── i_object_pool.h      # IObjectPool — main interface
 │   ├── i_pool_session.h     # IPoolSession — client session
