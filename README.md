@@ -34,7 +34,7 @@ Without pooling, each `CoCreateInstance` call creates a new object (and for out-
 
 ```bash
 # Clone
-git clone <repo-url>
+git clone https://github.com/Tsitko/custom_com_runtime.git
 cd custom_com_plus_test
 
 # Configuration
